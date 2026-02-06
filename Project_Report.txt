@@ -1,89 +1,61 @@
-Title
+Project Objective
 
-Implementation and Evaluation of K-Means Clustering Algorithm from Scratch Using NumPy
+The objective of this project is to implement the K-Means clustering algorithm completely from scratch using only NumPy without using any built-in clustering libraries such as sklearn.cluster.KMeans. The goal is to understand the internal working of clustering, centroid updates, and convergence behavior.
 
-Introduction
+Dataset
 
-Clustering is an unsupervised machine learning technique used to group similar data points based on their characteristics. Among various clustering algorithms, K-Means is widely used because of its simplicity, efficiency, and ease of implementation.
+Synthetic data was generated using sklearn.make_blobs.
 
-The main objective of this project is to implement the K-Means clustering algorithm completely from scratch using only NumPy for numerical computations, without using any built-in clustering libraries such as Scikit-learn’s KMeans. This helps in understanding the internal working of the algorithm and the mathematical concepts behind clustering.
+Number of samples: 400
+Number of features: 2
+True clusters: 4
+Cluster standard deviation: 1.5
 
-Objectives
+The dataset forms four clearly separable groups.
 
-The goals of this project are:
+Algorithm Implementation
 
-To implement K-Means using only NumPy
+The algorithm was implemented step-by-step:
 
-To generate a synthetic dataset suitable for clustering
+Randomly initialize k centroids
 
-To assign data points to nearest centroids
+Compute Euclidean distance between each point and centroids
 
-To update centroids iteratively
+Assign each point to nearest centroid
 
-To monitor convergence using WCSS
+Update centroids using mean of assigned points
 
-To determine the optimal number of clusters using the Elbow Method
+Repeat until centroid shift < tolerance or max iterations reached
 
-To visualize the final clustering results
+Class Structure
 
-Dataset Description
+The custom class contains:
 
-A synthetic dataset was created using the make_blobs function.
+initialize_centroids()
+assign_clusters()
+update_centroids()
+compute_wcss()
+fit()
 
-The dataset contains:
+WCSS history is tracked for every iteration to analyze convergence.
 
-400 samples
+Outputs Generated
 
-2 features
+Final cluster visualization
 
-4 natural cluster centers
+WCSS vs Iteration convergence plot
 
-Standard deviation of 1.5
+Elbow method plot
 
-The dataset is two-dimensional, which allows easy visualization of clustering results.
+Optimal K estimation
 
-Methodology
-
-The project followed the below steps:
-
-First, k centroids were randomly initialized from the dataset.
-Next, Euclidean distance was calculated between each point and every centroid.
-Each point was assigned to the nearest centroid to form clusters.
-New centroids were computed as the mean of assigned points.
-This process was repeated until the centroids stopped changing significantly.
-
-WCSS (Within-Cluster Sum of Squares) was calculated after every iteration to measure cluster compactness.
-
-Finally, the Elbow Method was applied to determine the optimal number of clusters, and results were visualized using plots.
-
-Tools and Technologies Used
+Tools Used
 
 Python
-
 NumPy
-
 Matplotlib
-
 Scikit-learn (only for dataset generation)
-
-Implementation Outcome
-
-The algorithm successfully:
-
-Clustered data into groups
-
-Reduced WCSS across iterations
-
-Converged within a few iterations
-
-Produced clear cluster visualization
-
-Identified the optimal number of clusters
-
-The final clusters were well separated and correctly represented the dataset structure.
 
 Conclusion
 
-The K-Means clustering algorithm was successfully implemented from scratch. The model efficiently grouped similar data points and minimized intra-cluster variance. The Elbow Method helped determine the optimal number of clusters, and the visualization confirmed correct clustering behavior.
-
-This project provided strong practical understanding of unsupervised learning and the internal mechanics of clustering algorithms.
+The algorithm successfully grouped similar data points and produced well-separated clusters. The results matched the expected number of clusters in the synthetic dataset. This confirms correct implementation of K-Means from scratch.
