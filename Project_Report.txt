@@ -1,0 +1,89 @@
+Title
+
+Implementation and Evaluation of K-Means Clustering Algorithm from Scratch Using NumPy
+
+Introduction
+
+Clustering is an unsupervised machine learning technique used to group similar data points based on their characteristics. Among various clustering algorithms, K-Means is widely used because of its simplicity, efficiency, and ease of implementation.
+
+The main objective of this project is to implement the K-Means clustering algorithm completely from scratch using only NumPy for numerical computations, without using any built-in clustering libraries such as Scikit-learn’s KMeans. This helps in understanding the internal working of the algorithm and the mathematical concepts behind clustering.
+
+Objectives
+
+The goals of this project are:
+
+To implement K-Means using only NumPy
+
+To generate a synthetic dataset suitable for clustering
+
+To assign data points to nearest centroids
+
+To update centroids iteratively
+
+To monitor convergence using WCSS
+
+To determine the optimal number of clusters using the Elbow Method
+
+To visualize the final clustering results
+
+Dataset Description
+
+A synthetic dataset was created using the make_blobs function.
+
+The dataset contains:
+
+400 samples
+
+2 features
+
+4 natural cluster centers
+
+Standard deviation of 1.5
+
+The dataset is two-dimensional, which allows easy visualization of clustering results.
+
+Methodology
+
+The project followed the below steps:
+
+First, k centroids were randomly initialized from the dataset.
+Next, Euclidean distance was calculated between each point and every centroid.
+Each point was assigned to the nearest centroid to form clusters.
+New centroids were computed as the mean of assigned points.
+This process was repeated until the centroids stopped changing significantly.
+
+WCSS (Within-Cluster Sum of Squares) was calculated after every iteration to measure cluster compactness.
+
+Finally, the Elbow Method was applied to determine the optimal number of clusters, and results were visualized using plots.
+
+Tools and Technologies Used
+
+Python
+
+NumPy
+
+Matplotlib
+
+Scikit-learn (only for dataset generation)
+
+Implementation Outcome
+
+The algorithm successfully:
+
+Clustered data into groups
+
+Reduced WCSS across iterations
+
+Converged within a few iterations
+
+Produced clear cluster visualization
+
+Identified the optimal number of clusters
+
+The final clusters were well separated and correctly represented the dataset structure.
+
+Conclusion
+
+The K-Means clustering algorithm was successfully implemented from scratch. The model efficiently grouped similar data points and minimized intra-cluster variance. The Elbow Method helped determine the optimal number of clusters, and the visualization confirmed correct clustering behavior.
+
+This project provided strong practical understanding of unsupervised learning and the internal mechanics of clustering algorithms.

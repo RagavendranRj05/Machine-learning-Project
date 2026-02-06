@@ -1,0 +1,65 @@
+Convergence Analysis
+
+From the iteration output, WCSS decreased significantly during the first few iterations. The value dropped rapidly from a high number and then gradually stabilized.
+
+This indicates that the centroids initially moved large distances but later settled into stable positions. The algorithm converged within a small number of iterations, showing good efficiency.
+
+WCSS Behavior
+
+The WCSS per iteration graph shows:
+
+Steep decline initially
+
+Slower decrease afterward
+
+Flat curve after convergence
+
+This confirms that the algorithm progressively minimized the variance inside each cluster.
+
+Lower WCSS means tighter and more compact clusters, which indicates better clustering performance.
+
+Elbow Method Analysis
+
+The Elbow plot shows a sharp drop in WCSS from K = 1 to around K = 4. After this point, the reduction becomes very small.
+
+This creates an elbow-shaped curve. The elbow occurs around K = 4–5.
+
+Since the dataset was generated with 4 centers and improvements beyond 4 are minimal, K = 4 is considered the most appropriate choice. Adding more clusters does not significantly improve performance and may lead to over-segmentation.
+
+Cluster Visualization Analysis
+
+The final scatter plot shows clearly separated clusters with minimal overlap.
+
+Each group is compact and centered around its centroid. The centroids lie near the middle of each cluster, indicating correct calculations.
+
+The visualization confirms that the algorithm successfully grouped similar data points together.
+
+Performance Evaluation
+
+The implementation demonstrated:
+
+Fast convergence
+
+Stable centroid updates
+
+Continuous reduction in error
+
+Accurate cluster separation
+
+The algorithm required only a few iterations to stabilize, making it computationally efficient.
+
+Observations
+
+The algorithm performs well when clusters are well separated.
+
+Random initialization may sometimes slightly change results, but overall performance remains consistent.
+
+WCSS is an effective metric to evaluate clustering compactness.
+
+The Elbow Method provides a simple way to choose the correct number of clusters.
+
+Final Inference
+
+The scratch implementation of K-Means effectively clustered the dataset and produced accurate results. The decreasing WCSS, clear elbow formation, and proper visualization confirm the correctness of the algorithm.
+
+The model demonstrates strong performance and validates the working principles of centroid-based clustering.
